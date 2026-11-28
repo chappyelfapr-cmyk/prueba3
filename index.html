@@ -1,0 +1,34 @@
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Espacio 1-Pino y Nieve</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+  	<!-- Cielo azul claro y plano blanc0 -->
+  	<a-sky color="#B3E5FC"></a-sky>
+  	<a-plane position="0 0 -4" rotation="-90 0 0" width="20" height="20" color="#FFFFFF"></a-plane>
+
+  	<!-- Modelado propio: pino -->
+  	<a-entity gltf-model="figura1.glb" position="0 0 -4" rotation="0 0 0" scale="0.5 0.5 0.5"></a-entity>
+
+  	<!-- Esferas blancas flotando alrededor del pino -->
+  	<a-sphere position="-1.1 1.2 -3.6" radius="0.2" color="#FFFFFF"></a-sphere>
+  	<a-sphere position="-1.3 1.8 -4.0" radius="0.18" color="#FFFFFF"></a-sphere>
+  	<a-sphere position="-1.0 0.9 -4.4" radius="0.2" color="#FFFFFF"></a-sphere>
+
+  	<a-sphere position="1.1 1.3 -3.6" radius="0.2" color="#FFFFFF"></a-sphere>
+  	<a-sphere position="1.3 1.9 -4.0" radius="0.18" color="#FFFFFF"></a-sphere>
+  	<a-sphere position="1.0 1.0 -4.4" radius="0.2" color="#FFFFFF"></a-sphere>
+
+  	<a-sphere position="-0.5 1.4 -3.1" radius="0.2" color="#FFFFFF"></a-sphere>
+    <a-sphere position="0.0 2.0 -3.0" radius="0.18" color="#FFFFFF"></a-sphere>
+    <a-sphere position="0.5 1.1 -3.2" radius="0.2" color="#FFFFFF"></a-sphere>
+
+    <a-sphere position="-0.5 1.5 -4.8" radius="0.2" color="#FFFFFF"></a-sphere>
+    <a-sphere position="0.0 1.2 -5.0" radius="0.18" color="#FFFFFF"></a-sphere>
+    <a-sphere position="0.5 1.7 -4.7" radius="0.2" color="#FFFFFF"></a-sphere>
+  </a-scene>
+</body>
+</html>
